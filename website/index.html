@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Site</title>
+    <link rel="stylesheet" href="style-colorful.css">
+</head>
+<body>
+    <!-- 導航列 -->
+    <nav class="navbar">
+        <div class="nav-brand">DEMO</div>
+        <ul class="nav-links">
+            <li><a href="#hero">首頁</a></li>
+            <li><a href="#about">關於</a></li>
+            <li><a href="#works">作品</a></li>
+            <li><a href="#contact">聯絡</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero 區塊 -->
+    <section id="hero" class="section hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="HELLO WORLD">HELLO WORLD</h1>
+            <p class="subtitle">一頁式深色科技風格練習網站</p>
+            <a href="#about" class="btn">探索更多</a>
+        </div>
+        <div class="hero-particles"></div>
+    </section>
+
+    <!-- 關於區塊 -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">關於我們</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>快速開發</h3>
+                    <p>使用現代化工具與流程，高效率完成專案交付。</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🎨</div>
+                    <h3>視覺設計</h3>
+                    <p>注重使用者體驗，打造直覺且美觀的介面。</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>持續優化</h3>
+                    <p>不斷迭代改進，追求最佳效能與品質。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品區塊 -->
+    <section id="works" class="section works">
+        <div class="container">
+            <h2 class="section-title">作品展示</h2>
+            <div class="works-grid">
+                <div class="work-card">
+                    <div class="work-image"></div>
+                    <div class="work-info">
+                        <h3>專案 Alpha</h3>
+                        <p>概念設計與原型開發</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-image"></div>
+                    <div class="work-info">
+                        <h3>專案 Beta</h3>
+                        <p>互動式資料視覺化</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-image"></div>
+                    <div class="work-info">
+                        <h3>專案 Gamma</h3>
+                        <p>全端應用開發</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-image"></div>
+                    <div class="work-info">
+                        <h3>專案 Delta</h3>
+                        <p>AI 工具整合平台</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡區塊 -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">聯絡我們</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="姓名" class="form-input">
+                <input type="email" placeholder="Email" class="form-input">
+                <textarea placeholder="訊息內容" class="form-input form-textarea"></textarea>
+                <button type="submit" class="btn">送出訊息</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Demo Site. 練習用途。</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
